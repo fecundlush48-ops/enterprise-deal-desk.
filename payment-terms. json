@@ -1,0 +1,5 @@
+{
+  "standardPaymentTerms": "Net 30",
+  "extendedTermsAllowed": ["Net 45", "Net 60"],
+  'requiresFinanceApproval": true,
+  "minimumAnnualContractUSD": 25000
